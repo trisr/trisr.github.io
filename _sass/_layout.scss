@@ -202,6 +202,147 @@
     font-family: "Montserrat", sans-serif;
 }
 
+.experience-preview {
+    margin-top: $spacing-unit * 2;
+    padding-top: $spacing-unit * 1.5;
+    border-top: 1px solid $grey-color-light;
+}
+
+.experience-preview__intro {
+    margin-bottom: $spacing-unit;
+}
+
+.experience-preview__eyebrow {
+    margin-bottom: 6px;
+    color: $grey-color;
+    font-family: "IBM Plex Sans", sans-serif !important;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+}
+
+.experience-preview__intro h2 {
+    margin-bottom: 4px;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: -0.04em;
+}
+
+.experience-timeline {
+    position: relative;
+    margin: 0;
+    list-style: none;
+
+    &:before {
+        position: absolute;
+        top: 20px;
+        bottom: 28px;
+        left: 144px;
+        width: 1px;
+        background: $grey-color-light;
+        content: "";
+    }
+}
+
+.experience-timeline__item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 125px minmax(0, 1fr);
+    column-gap: 40px;
+    padding: 20px 0 22px;
+    border-bottom: 1px solid $grey-color-light;
+
+    &:first-child {
+        padding-top: 0;
+    }
+
+    &:last-child {
+        border-bottom: 0;
+    }
+
+    &:before {
+        position: absolute;
+        top: 26px;
+        left: 139px;
+        width: 9px;
+        height: 9px;
+        border: 2px solid $background-color;
+        border-radius: 50%;
+        background: $brand-color;
+        content: "";
+    }
+
+    &:first-child:before {
+        top: 6px;
+    }
+}
+
+.experience-timeline__date {
+    padding-top: 2px;
+    color: $grey-color;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.experience-timeline__content {
+    padding-left: 4px;
+
+    h3 {
+        margin-bottom: 5px;
+        font-size: 18px;
+        font-weight: 400;
+
+        span:first-child {
+            color: $grey-color-dark;
+            font-weight: 600;
+        }
+    }
+
+    p {
+        margin-bottom: 0;
+        color: $grey-color-dark;
+        font-size: 15px;
+        line-height: 1.65;
+    }
+}
+
+.experience-timeline__divider {
+    padding: 0 5px;
+    color: $grey-color;
+}
+
+@include media-query($on-palm) {
+    .experience-preview {
+        margin-top: $spacing-unit * 1.5;
+        padding-top: $spacing-unit;
+    }
+
+    .experience-timeline:before {
+        left: 4px;
+        top: 24px;
+    }
+
+    .experience-timeline__item {
+        display: block;
+        padding: 20px 0 22px 25px;
+
+        &:before,
+        &:first-child:before {
+            top: 24px;
+            left: 0;
+        }
+    }
+
+    .experience-timeline__content {
+        padding-left: 0;
+    }
+
+    .experience-timeline__date {
+        display: block;
+        margin-bottom: 5px;
+    }
+}
+
 .page-heading {
     font-size: 20px;
 }
