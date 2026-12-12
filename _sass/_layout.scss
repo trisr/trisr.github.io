@@ -343,6 +343,75 @@
     }
 }
 
+.speaking-section {
+    margin-top: $spacing-unit * 2;
+    padding-top: $spacing-unit * 1.5;
+    border-top: 1px solid $grey-color-light;
+}
+
+.speaking-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.speaking-card {
+    overflow: hidden;
+    padding: 22px;
+    border: 1px solid $grey-color-light;
+    border-radius: 6px;
+    background: #fff;
+
+    h3 {
+        margin: 9px 0 7px;
+        color: $grey-color-dark;
+        font-size: 19px;
+        font-weight: 600;
+        line-height: 1.35;
+    }
+}
+
+.speaking-card__image {
+    display: block;
+    width: calc(100% + 44px);
+    max-width: none;
+    height: 160px;
+    margin: -22px -22px 18px;
+    object-fit: cover;
+}
+
+.speaking-card__date {
+    color: $grey-color;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 13px;
+}
+
+.page-content p.speaking-card__organizer {
+    margin-bottom: 12px;
+    color: $brand-color;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.page-content p.speaking-card__description {
+    margin-bottom: 0;
+    color: $grey-color-dark;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+@include media-query($on-palm) {
+    .speaking-section {
+        margin-top: $spacing-unit * 1.5;
+        padding-top: $spacing-unit;
+    }
+
+    .speaking-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 .page-heading {
     font-size: 20px;
 }

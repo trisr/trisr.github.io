@@ -48,3 +48,33 @@ title: About
     </li>
   </ol>
 </section>
+
+<section class="speaking-section" aria-labelledby="speaking-heading">
+  <div class="experience-preview__intro">
+    <p class="experience-preview__eyebrow">TALKS &amp; EVENTS</p>
+    <h2 id="speaking-heading">Speaking</h2>
+  </div>
+
+  <div class="speaking-grid">
+    <article class="speaking-card">
+      <time class="speaking-card__date" datetime="2025-11-25">November 25, 2025</time>
+      <h3>SEO Strategy: Strategy, Code &amp; Content</h3>
+      <p class="speaking-card__organizer">DANA</p>
+      <p class="speaking-card__description">Online Frontend's sharing session</p>
+    </article>
+
+    <article class="speaking-card">
+      <time class="speaking-card__date" datetime="2022-12-20">December 20 - 21, 2022</time>
+      <h3>Hackathon: Festival Data</h3>
+      <p class="speaking-card__organizer">Regsosek Bappenas</p>
+      <p class="speaking-card__description">Sharing Software Development Lifecycle on day 1. Hackathon's Judge on day 2</p>
+    </article>
+
+    <article class="speaking-card">
+      <time class="speaking-card__date" datetime="2022-06-24">June 24, 2022</time>
+      <h3>Technical SEO Checklist</h3>
+      <p class="speaking-card__organizer">Tokopedia</p>
+      <p class="speaking-card__description">Tokopedia's Webtalk bi-annual session. Held online due to Covid</p>
+    </article>
+  </div>
+</section>
