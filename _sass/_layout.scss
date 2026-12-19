@@ -118,6 +118,53 @@
     line-height: 1.45;
 }
 
+.profile-intro {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+}
+
+.profile-intro__identity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .profile-photo {
+        margin-bottom: 8px;
+    }
+
+    .profile-subtitle {
+        margin: 0;
+        font-size: 20px;
+        text-align: center;
+    }
+}
+
+.profile-intro__description p:last-child {
+    margin-bottom: 0;
+}
+
+@include media-query($on-palm) {
+    .profile-intro {
+        grid-template-columns: 1fr;
+        gap: $spacing-unit;
+    }
+
+    .profile-intro__identity {
+        align-items: center;
+
+        .profile-photo {
+            width: 112px;
+            height: 112px;
+        }
+
+        .profile-subtitle {
+            font-size: 16px;
+        }
+    }
+}
+
 
 
 /**
