@@ -4,6 +4,16 @@ title: About
 permalink: /about
 ---
 
+<div class="about-summary">
+  <p>As a Web Platform Engineer with over a decade of experience, I specialize in creating aesthetically pleasing and highly functional web interfaces. With 10+ years in web frontend development and 5+ years in team management, I bring a wealth of expertise and leadership to every project.</p>
+  <p>My collaborative approach ensures seamless teamwork across departments, resulting in high-quality products with exceptional user experiences that enhance productivity and drive user engagement.</p>
+  <p>I have successfully delivered several major projects, including:</p>
+  <p>GoBox Dashboard: Developed an automated monitoring and calculation system.<br>
+  Bridestory Market: Created a tenant booking system, simplifying the booking process and providing real-time spot availability.<br>
+  Tokopedia's Keuangan: Contributed to increasing revenue through the Modal Toko feature.</p>
+  <p>In addition, I possess over 2 years of experience as an SEO Engineer, where I have effectively improved organic metrics and search engine rankings.</p>
+</div>
+
 <section class="experience-preview" aria-labelledby="experience-heading">
   <div class="experience-preview__intro">
     <p class="experience-preview__eyebrow">CAREER</p>
