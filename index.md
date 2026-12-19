@@ -34,7 +34,7 @@ layout: default
 
     <article class="speaking-card">
       <time class="speaking-card__date" datetime="2022-12-20">December 20 - 21, 2022</time>
-      <h3>Hackathon: Festival Data</h3>
+      <h3><a class="speaking-card__link" href="https://www.youtube.com/watch?v=audhg4DSCJ4" target="_blank" rel="noopener noreferrer">Hackathon: Festival Data</a></h3>
       <p class="speaking-card__organizer">Regsosek Bappenas</p>
       <p class="speaking-card__description">Sharing Software Development Lifecycle on day 1. Hackathon's Judge on day 2</p>
     </article>
